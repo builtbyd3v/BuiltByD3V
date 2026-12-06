@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img" aria-label="Stack">
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-  </style>
-  <text x="0" y="18" class="sans" font-size="13" font-weight="600" fill="#59636e">Stack</text>
-  <line x1="0" y1="28" x2="840" y2="28" stroke="#d8dee4" stroke-width="1" />
-</svg>

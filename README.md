@@ -1,64 +1,94 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Dev Goswami: Incoming SWE Intern @ JPMorganChase. AI & Full-Stack Engineer. 2x 1st-place hackathon winner. WGU '27. I own the full system: architecture, CI, and evals." src="./assets/hero-dark.svg" width="100%" />
-</picture>
+# Hi, I'm Dev
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-work-light.svg" />
-  <img alt="Selected work" src="./assets/sec-work-dark.svg" width="100%" />
-</picture>
+Incoming Software Engineer Intern at **JPMorganChase** (Summer 2027) · AI & Full-Stack Engineer · 2x Hackathon Winner
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-jpmc-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-jpmc-light.svg" />
-  <img alt="JPMorganChase Code for Good (1st Place, Nov 2026): Led 4-person team in 24h; 42/60 PRs, AWS EC2 backend, CI merge gate, and held-out chatbot evals." src="./assets/work-jpmc-dark.svg" width="100%" />
-</picture>
+I build across AI engineering and the full stack, and I operate like an engineer who owns the whole system: clean architecture, automated tests, and eval harnesses that prove it works. B.S. Software Engineering student at Western Governors University ('27) and CodePath alum with honors in WEB103 and AI110. Based in Gainesville, FL.
 
-<a href="https://github.com/builtbyd3v/Albie">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-albie-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-albie-light.svg" />
-    <img alt="Albie (1st Overall, Oct 2026): Quest 3 voice AI; 53/85 PRs, speech accuracy 10% to 90% (2,339 turns), 60-tool MCP registry, <0.1s editor calls." src="./assets/work-albie-dark.svg" width="100%" />
-  </picture>
-</a>
+## What I've built
+
+**JPMorganChase Code for Good: Grant Helper** · **1st Place, Sturge-Weber Foundation Challenge** (Nov 2026) · Team Lead & Full-Stack Engineer
+- Led a 4-person team to ship a grant-finding and drafting app for the foundation's staff in 24 hours; wrote the API contract and 35 issues that split the work, and authored **42 of 60 PRs**
+- Deployed the AWS EC2 backend (rule-based lead scoring with no LLM calls, leads tracker, source-checked drafting route), set up CI that blocked AI-drafted text misstating its source from merging, and built a staff chatbot with a held-out eval harness
+
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `AWS EC2` `Anthropic SDK`
+
+**[Albie](https://github.com/builtbyd3v/Albie)** · **1st Place Overall + MLH Best Open Source**, Gator Hack V at UF AI Days (Oct 2026) · Team of 5
+- Designed the voice architecture of a Meta Quest 3 AI coding assistant (FastAPI streaming audio to Grok Voice 3.0, code work handed to Claude Agent SDK) and authored **53 of 85 merged PRs**
+- Raised natural-speech accuracy from **10% to ~90%** with zero missed turns across 2,339 eval turns on 3 parallel hubs, built a 60-tool MCP + realtime registry with an error and overfitting watcher, and cut editor latency from **0.3-1.1 s to <0.1 s** via a VS Code extension streamed over WebRTC
+
+`Python` `C#` `Unity` `FastAPI` `Claude Agent SDK` `Grok Voice 3.0` `WebRTC`
 
 <!-- TODO: Update Burrow bullets and stack before merging -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-burrow-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-burrow-light.svg" />
-  <img alt="Burrow (Solo, Nov 2026): Always-on 2-node AI agent home cloud; passwordless reboot recovery and Coolify behind Cloudflare Tunnel." src="./assets/work-burrow-dark.svg" width="100%" />
-</picture>
+**Burrow** · Solo · Always-on cloud for AI coding agents (Nov 2026)
+- Built an always-on 2-node home cloud (RTX 4070 Ti, RTX 3060 Ti) running Claude Code, Codex, and Gemini agents in parallel from a MacBook or phone, with one-command sync of 70 agent skills and passwordless reboot recovery
+- Self-hosted Coolify behind a Cloudflare Tunnel (`*.devgoswami.com` HTTPS, zero open router ports, admin on Tailscale, verified over cellular with a 10-check script)
 
-<a href="https://samehere.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-samehere-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-samehere-light.svg" />
-    <img alt="samehere.dev (Solo, Oct 2026): Verified hackathon profiles for CS students; Vercel card render 4.5s to 1s via single-SVG heatmap + Apple Wallet." src="./assets/work-samehere-dark.svg" width="100%" />
-  </picture>
-</a>
+`Linux (WSL2)` `Docker` `systemd` `Tailscale` `Cloudflare Tunnel` `Coolify`
 
-<a href="https://github.com/eneskirca/nodeterm">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-nodeterm-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/work-nodeterm-light.svg" />
-    <img alt="nodeterm (5 OSS PRs): 9x faster macOS dictation (5.97s to 0.64s) via Metal shader fix, fixed 4/4 crash, raised contrast >=3:1, added Cursor CLI." src="./assets/work-nodeterm-dark.svg" width="100%" />
-  </picture>
-</a>
+**[samehere.dev](https://samehere.dev)** · Solo · Launched Oct 2026  
+A profile site where CS students find hackathon teammates, with every stat counted from real data (Devpost-verified prizes, shipped projects, GitHub contributions). Cut the profile card's uncached Vercel render from **4.5 s to ~1 s** by drawing its heatmap as one SVG; ships as a link preview, an image, and an Apple Wallet pass.  
+`Next.js` `React` `TypeScript` `Supabase` `Tailwind CSS` `Apple Wallet`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg" />
-  <img alt="Stack" src="./assets/sec-stack-dark.svg" width="100%" />
-</picture>
+## Open source
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Languages, Frameworks, AI, Engineering, and Tools stack with brand icons" src="./assets/stack-dark.svg" width="100%" />
-</picture>
+**5 merged PRs** to **[nodeterm](https://github.com/eneskirca/nodeterm)**, a node-based terminal manager for AI coding agents (`TypeScript` `Electron` `whisper.cpp`):
 
----
+- [#1284](https://github.com/eneskirca/nodeterm/pull/1284) Cut macOS dictation time **9x** (`5.97 s` to `0.64 s`) by tracing a silent CPU fallback to Metal shaders hidden in `app.asar`
+- [#1279](https://github.com/eneskirca/nodeterm/pull/1279) Fixed a speech-engine crash (`4 of 4` runs) from uninitialized `whisper.cpp` params by patching the native binding
+- [#1285](https://github.com/eneskirca/nodeterm/pull/1285) Raised Liquid Glass text contrast from `~1:1` to at least `3:1` at every transparency level with no frame-time cost
+- [#1128](https://github.com/eneskirca/nodeterm/pull/1128) Added Cursor's agent CLI as a built-in agent with live status, usage meters, chat, resume, and permission modes
+
+## Tech
+
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE)
+![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138)
+![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=A879FF)
+
+**Frameworks**  
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-161b22?style=flat-square&logo=swift&logoColor=F05138)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=68C151)
+
+**AI**  
+![Claude Code](https://img.shields.io/badge/Claude%20Code-161b22?style=flat-square&logo=claude&logoColor=D97757)
+![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Grok Voice 3.0](https://img.shields.io/badge/Grok%20Voice%203.0-161b22?style=flat-square)
+![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-161b22?style=flat-square)
+![Agent Tool Design](https://img.shields.io/badge/Agent%20Tool%20Design-161b22?style=flat-square)
+
+**Engineering**  
+![System Design](https://img.shields.io/badge/System%20Design-161b22?style=flat-square)
+![API Design](https://img.shields.io/badge/API%20Design-161b22?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-161b22?style=flat-square)
+![Test-Driven Development](https://img.shields.io/badge/Test--Driven%20Development-161b22?style=flat-square)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F03C2E)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=6C95FF)
+![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-161b22?style=flat-square&logo=stripe&logoColor=857EFF)
+![Xcode](https://img.shields.io/badge/Xcode-161b22?style=flat-square&logo=xcode&logoColor=147EFB)
+
+## Connect
 
 [builtbyd3v.com](https://builtbyd3v.com) · [LinkedIn](https://linkedin.com/in/builtbydev) · [contact@builtbyd3v.com](mailto:contact@builtbyd3v.com)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake-dark.svg" width="100%" />
+</picture>
