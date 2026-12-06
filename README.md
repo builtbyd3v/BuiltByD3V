@@ -12,11 +12,15 @@ I build across AI engineering and the full stack, and I operate like an engineer
 
 ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-161b22?style=flat-square) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
 
+<br />
+
 **[Albie](https://github.com/builtbyd3v/Albie)** · **1st Place Overall + MLH Best Open Source**, Gator Hack V at UF AI Days (Oct 2026) · Team of 5
 - Designed the voice architecture of a Meta Quest 3 AI coding assistant (FastAPI streaming audio to Grok Voice 3.0, code work handed to Claude Agent SDK) and authored **53 of 85 merged PRs**
 - Raised natural-speech accuracy from **10% to ~90%** with zero missed turns across 2,339 eval turns on 3 parallel hubs, built a 60-tool MCP + realtime registry with an error and overfitting watcher, and cut editor latency from **0.3-1.1 s to <0.1 s** via a VS Code extension streamed over WebRTC
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE) ![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square) ![Unity](https://img.shields.io/badge/Unity-161b22?style=flat-square&logo=unity&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-161b22?style=flat-square&logo=claude&logoColor=D97757) ![Grok Voice 3.0](https://img.shields.io/badge/Grok%20Voice%203.0-161b22?style=flat-square) ![WebRTC](https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=white)
+
+<br />
 
 <!-- TODO: Update Burrow bullets and stack before merging -->
 **Burrow** · Solo · Always-on cloud for AI coding agents (Nov 2026)
@@ -24,6 +28,8 @@ I build across AI engineering and the full stack, and I operate like an engineer
 - Self-hosted Coolify behind a Cloudflare Tunnel (`*.devgoswami.com` HTTPS, zero open router ports, admin on Tailscale, verified over cellular with a 10-check script)
 
 ![Linux (WSL2)](https://img.shields.io/badge/Linux%20%28WSL2%29-161b22?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![systemd](https://img.shields.io/badge/systemd-161b22?style=flat-square) ![Tailscale](https://img.shields.io/badge/Tailscale-161b22?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-161b22?style=flat-square&logo=cloudflare&logoColor=F38020) ![Coolify](https://img.shields.io/badge/Coolify-161b22?style=flat-square&logo=coolify&logoColor=8B5CF6)
+
+<br />
 
 **[samehere.dev](https://samehere.dev)** · Solo · Launched Oct 2026  
 A profile site where CS students find hackathon teammates, with every stat counted from real data (Devpost-verified prizes, shipped projects, GitHub contributions). Cut the profile card's uncached Vercel render from **4.5 s to ~1 s** by drawing its heatmap as one SVG; ships as a link preview, an image, and an Apple Wallet pass.
