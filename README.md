@@ -1,4 +1,4 @@
-# Hi, I'm Dev
+# Hi, I'm Dev 👋
 
 Incoming Software Engineer Intern at **JPMorganChase** (Summer 2027) · AI & Full-Stack Engineer · 2x Hackathon Winner
 
@@ -22,7 +22,6 @@ I build across AI engineering and the full stack, and I operate like an engineer
 
 <br />
 
-<!-- TODO: Update Burrow bullets and stack before merging -->
 **Burrow** · Solo · Always-on cloud for AI coding agents (Nov 2026)
 - Built an always-on 2-node home cloud (RTX 4070 Ti, RTX 3060 Ti) running Claude Code, Codex, and Gemini agents in parallel from a MacBook or phone, with one-command sync of 70 agent skills and passwordless reboot recovery
 - Self-hosted Coolify behind a Cloudflare Tunnel (`*.devgoswami.com` HTTPS, zero open router ports, admin on Tailscale, verified over cellular with a 10-check script)
@@ -36,6 +35,8 @@ A profile site where CS students find hackathon teammates, with every stat count
 
 ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Apple Wallet](https://img.shields.io/badge/Apple%20Wallet-161b22?style=flat-square&logo=apple&logoColor=white)
 
+<br />
+
 ## Open source
 
 **5 merged PRs** to **[nodeterm](https://github.com/eneskirca/nodeterm)**, a node-based terminal manager for AI coding agents:
@@ -46,6 +47,8 @@ A profile site where CS students find hackathon teammates, with every stat count
 - [#1128](https://github.com/eneskirca/nodeterm/pull/1128) Added Cursor's agent CLI as a built-in agent with live status, usage meters, chat, resume, and permission modes
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Electron](https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=6FE3F5) ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-161b22?style=flat-square)
+
+<br />
 
 ## Tech
 
