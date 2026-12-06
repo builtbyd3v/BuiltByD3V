@@ -10,76 +10,58 @@ I build across AI engineering and the full stack, and I operate like an engineer
 - Led a 4-person team to ship a grant-finding and drafting app for the foundation's staff in 24 hours; wrote the API contract and 35 issues that split the work, and authored **42 of 60 PRs**
 - Deployed the AWS EC2 backend (rule-based lead scoring with no LLM calls, leads tracker, source-checked drafting route), set up CI that blocked AI-drafted text misstating its source from merging, and built a staff chatbot with a held-out eval harness
 
-`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `AWS EC2` `Anthropic SDK`
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-161b22?style=flat-square) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
 
 **[Albie](https://github.com/builtbyd3v/Albie)** · **1st Place Overall + MLH Best Open Source**, Gator Hack V at UF AI Days (Oct 2026) · Team of 5
 - Designed the voice architecture of a Meta Quest 3 AI coding assistant (FastAPI streaming audio to Grok Voice 3.0, code work handed to Claude Agent SDK) and authored **53 of 85 merged PRs**
 - Raised natural-speech accuracy from **10% to ~90%** with zero missed turns across 2,339 eval turns on 3 parallel hubs, built a 60-tool MCP + realtime registry with an error and overfitting watcher, and cut editor latency from **0.3-1.1 s to <0.1 s** via a VS Code extension streamed over WebRTC
 
-`Python` `C#` `Unity` `FastAPI` `Claude Agent SDK` `Grok Voice 3.0` `WebRTC`
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE) ![C#](https://img.shields.io/badge/C%23-161b22?style=flat-square) ![Unity](https://img.shields.io/badge/Unity-161b22?style=flat-square&logo=unity&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-161b22?style=flat-square&logo=claude&logoColor=D97757) ![Grok Voice 3.0](https://img.shields.io/badge/Grok%20Voice%203.0-161b22?style=flat-square) ![WebRTC](https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=white)
 
 <!-- TODO: Update Burrow bullets and stack before merging -->
 **Burrow** · Solo · Always-on cloud for AI coding agents (Nov 2026)
 - Built an always-on 2-node home cloud (RTX 4070 Ti, RTX 3060 Ti) running Claude Code, Codex, and Gemini agents in parallel from a MacBook or phone, with one-command sync of 70 agent skills and passwordless reboot recovery
 - Self-hosted Coolify behind a Cloudflare Tunnel (`*.devgoswami.com` HTTPS, zero open router ports, admin on Tailscale, verified over cellular with a 10-check script)
 
-`Linux (WSL2)` `Docker` `systemd` `Tailscale` `Cloudflare Tunnel` `Coolify`
+![Linux (WSL2)](https://img.shields.io/badge/Linux%20%28WSL2%29-161b22?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![systemd](https://img.shields.io/badge/systemd-161b22?style=flat-square) ![Tailscale](https://img.shields.io/badge/Tailscale-161b22?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-161b22?style=flat-square&logo=cloudflare&logoColor=F38020) ![Coolify](https://img.shields.io/badge/Coolify-161b22?style=flat-square&logo=coolify&logoColor=8B5CF6)
 
 **[samehere.dev](https://samehere.dev)** · Solo · Launched Oct 2026  
-A profile site where CS students find hackathon teammates, with every stat counted from real data (Devpost-verified prizes, shipped projects, GitHub contributions). Cut the profile card's uncached Vercel render from **4.5 s to ~1 s** by drawing its heatmap as one SVG; ships as a link preview, an image, and an Apple Wallet pass.  
-`Next.js` `React` `TypeScript` `Supabase` `Tailwind CSS` `Apple Wallet`
+A profile site where CS students find hackathon teammates, with every stat counted from real data (Devpost-verified prizes, shipped projects, GitHub contributions). Cut the profile card's uncached Vercel render from **4.5 s to ~1 s** by drawing its heatmap as one SVG; ships as a link preview, an image, and an Apple Wallet pass.
+
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Apple Wallet](https://img.shields.io/badge/Apple%20Wallet-161b22?style=flat-square&logo=apple&logoColor=white)
 
 ## Open source
 
-**5 merged PRs** to **[nodeterm](https://github.com/eneskirca/nodeterm)**, a node-based terminal manager for AI coding agents (`TypeScript` `Electron` `whisper.cpp`):
+**5 merged PRs** to **[nodeterm](https://github.com/eneskirca/nodeterm)**, a node-based terminal manager for AI coding agents:
 
 - [#1284](https://github.com/eneskirca/nodeterm/pull/1284) Cut macOS dictation time **9x** (`5.97 s` to `0.64 s`) by tracing a silent CPU fallback to Metal shaders hidden in `app.asar`
 - [#1279](https://github.com/eneskirca/nodeterm/pull/1279) Fixed a speech-engine crash (`4 of 4` runs) from uninitialized `whisper.cpp` params by patching the native binding
 - [#1285](https://github.com/eneskirca/nodeterm/pull/1285) Raised Liquid Glass text contrast from `~1:1` to at least `3:1` at every transparency level with no frame-time cost
 - [#1128](https://github.com/eneskirca/nodeterm/pull/1128) Added Cursor's agent CLI as a built-in agent with live status, usage meters, chat, resume, and permission modes
 
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Electron](https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=6FE3F5) ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-161b22?style=flat-square)
+
 ## Tech
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE)
-![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138)
-![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=A879FF)
+**Languages**
 
-**Frameworks**  
-![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-161b22?style=flat-square&logo=swift&logoColor=F05138)
-![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=68C151)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE) ![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=A879FF)
 
-**AI**  
-![Claude Code](https://img.shields.io/badge/Claude%20Code-161b22?style=flat-square&logo=claude&logoColor=D97757)
-![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Grok Voice 3.0](https://img.shields.io/badge/Grok%20Voice%203.0-161b22?style=flat-square)
-![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-161b22?style=flat-square)
-![Agent Tool Design](https://img.shields.io/badge/Agent%20Tool%20Design-161b22?style=flat-square)
+**Frameworks**
 
-**Engineering**  
-![System Design](https://img.shields.io/badge/System%20Design-161b22?style=flat-square)
-![API Design](https://img.shields.io/badge/API%20Design-161b22?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-161b22?style=flat-square)
-![Test-Driven Development](https://img.shields.io/badge/Test--Driven%20Development-161b22?style=flat-square)
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-161b22?style=flat-square&logo=swift&logoColor=007AFF) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=68C151)
 
-**Tools**  
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F03C2E)
-![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=6C95FF)
-![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-161b22?style=flat-square&logo=stripe&logoColor=857EFF)
-![Xcode](https://img.shields.io/badge/Xcode-161b22?style=flat-square&logo=xcode&logoColor=147EFB)
+**AI**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-161b22?style=flat-square&logo=claude&logoColor=D97757) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-161b22?style=flat-square&logo=claude&logoColor=D97757) ![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Grok Voice 3.0](https://img.shields.io/badge/Grok%20Voice%203.0-161b22?style=flat-square) ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-161b22?style=flat-square) ![Agent Tool Design](https://img.shields.io/badge/Agent%20Tool%20Design-161b22?style=flat-square)
+
+**Engineering**
+
+![System Design](https://img.shields.io/badge/System%20Design-161b22?style=flat-square) ![API Design](https://img.shields.io/badge/API%20Design-161b22?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI%2FCD-161b22?style=flat-square) ![Test-Driven Development](https://img.shields.io/badge/Test--Driven%20Development-161b22?style=flat-square)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F03C2E) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=6C95FF) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-161b22?style=flat-square&logo=stripe&logoColor=857EFF) ![Xcode](https://img.shields.io/badge/Xcode-161b22?style=flat-square&logo=xcode&logoColor=147EFB)
 
 ## Connect
 
