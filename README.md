@@ -6,11 +6,11 @@ I build across AI engineering and the full stack, and I operate like an engineer
 
 ## What I've built
 
-**JPMorganChase Code for Good: Grant Helper** · **1st Place, Sturge-Weber Foundation Challenge** (Nov 2026) · Team Lead & Full-Stack Engineer
-- Led a 4-person team to ship a grant-finding and drafting app for the foundation's staff in 24 hours; wrote the API contract and 35 issues that split the work, and authored **42 of 60 PRs**
-- Deployed the AWS EC2 backend (rule-based lead scoring with no LLM calls, leads tracker, source-checked drafting route), set up CI that blocked AI-drafted text misstating its source from merging, and built a staff chatbot with a held-out eval harness
+**Burrow** · Solo · Self-hosted 3-machine personal cloud & AI engineering platform (Nov-Dec 2026)
+- Built a zero-open-port personal cloud across a MacBook Pro controller, an always-on 24/7 server (RTX 3060 Ti), and a zero-idle compute workstation (RTX 4070 Ti): a Tailscale-only Next.js Control Center PWA with fail-closed deploy log secret masking, a zero-dependency Node.js **MCP Streamable HTTP** server (7 allowlisted ops tools, `timingSafeEqual` auth, 14 unit tests), and a native Swift/AppKit macOS menu-bar companion app
+- Self-hosted Coolify PaaS (one-command private GitHub repo deploys over Cloudflare Tunnel HTTPS) alongside Postgres/`pgvector`, Redis, S3, and encrypted `restic` backups, automated cross-machine agent config syncing (Claude Code, Codex, Gemini), and dynamic Retina 120 Hz desktop streaming (**~3.3 ms** hardware decode, **0% frame drops**)
 
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-161b22?style=flat-square) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138) ![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Tailscale](https://img.shields.io/badge/Tailscale-161b22?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-161b22?style=flat-square&logo=cloudflare&logoColor=F38020) ![Coolify](https://img.shields.io/badge/Coolify-161b22?style=flat-square&logo=coolify&logoColor=8B5CF6)
 
 <br />
 
@@ -22,11 +22,11 @@ I build across AI engineering and the full stack, and I operate like an engineer
 
 <br />
 
-**Burrow** · Solo · Self-hosted 3-machine personal cloud & AI engineering platform (Nov-Dec 2026)
-- Built a zero-open-port personal cloud across a MacBook Pro controller, an always-on 24/7 server (RTX 3060 Ti), and a zero-idle compute workstation (RTX 4070 Ti): a Tailscale-only Next.js Control Center PWA with fail-closed deploy log secret masking, a zero-dependency Node.js **MCP Streamable HTTP** server (7 allowlisted ops tools, `timingSafeEqual` auth, 14 unit tests), and a native Swift/AppKit macOS menu-bar companion app
-- Self-hosted Coolify PaaS (one-command private GitHub repo deploys over Cloudflare Tunnel HTTPS) alongside Postgres/`pgvector`, Redis, S3, and encrypted `restic` backups, automated cross-machine agent config syncing (Claude Code, Codex, Gemini), and dynamic Retina 120 Hz desktop streaming (**~3.3 ms** hardware decode, **0% frame drops**)
+**JPMorganChase Code for Good: Grant Helper** · **1st Place, Sturge-Weber Foundation Challenge** (Nov 2026) · Team Lead & Full-Stack Engineer
+- Led a 4-person team to ship a grant-finding and drafting app for the foundation's staff in 24 hours; wrote the API contract and 35 issues that split the work, and authored **42 of 60 PRs**
+- Deployed the AWS EC2 backend (rule-based lead scoring with no LLM calls, leads tracker, source-checked drafting route), set up CI that blocked AI-drafted text misstating its source from merging, and built a staff chatbot with a held-out eval harness
 
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138) ![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Tailscale](https://img.shields.io/badge/Tailscale-161b22?style=flat-square&logo=tailscale&logoColor=white) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-161b22?style=flat-square&logo=cloudflare&logoColor=F38020) ![Coolify](https://img.shields.io/badge/Coolify-161b22?style=flat-square&logo=coolify&logoColor=8B5CF6)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-161b22?style=flat-square) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-161b22?style=flat-square&logo=anthropic&logoColor=white)
 
 <br />
 
