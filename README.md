@@ -6,7 +6,7 @@ I build across AI engineering and the full stack, and I operate like an engineer
 
 ## What I've built
 
-**Burrow** · Solo · Self-hosted 3-machine personal cloud & AI engineering platform (Nov-Dec 2026)
+**[Burrow](https://github.com/builtbyd3v/burrow)** · Solo · Self-hosted 3-machine personal cloud & AI engineering platform (Nov-Dec 2026)
 - Built a zero-open-port personal cloud across a MacBook Pro controller, an always-on 24/7 server (RTX 3060 Ti), and a zero-idle compute workstation (RTX 4070 Ti): a Tailscale-only Next.js Control Center PWA with fail-closed deploy log secret masking, a zero-dependency Node.js **MCP Streamable HTTP** server (7 allowlisted ops tools, `timingSafeEqual` auth, 14 unit tests), and a native Swift/AppKit macOS menu-bar companion app
 - Self-hosted Coolify PaaS (one-command private GitHub repo deploys over Cloudflare Tunnel HTTPS) alongside Postgres/`pgvector`, Redis, S3, and encrypted `restic` backups, automated cross-machine agent config syncing (Claude Code, Codex, Gemini), and dynamic Retina 120 Hz desktop streaming (**~3.3 ms** hardware decode, **0% frame drops**)
 
