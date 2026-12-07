@@ -75,11 +75,3 @@ A profile site where CS students find hackathon teammates, with every stat count
 ## Connect
 
 [builtbyd3v.com](https://builtbyd3v.com) · [LinkedIn](https://linkedin.com/in/builtbydev) · [contact@builtbyd3v.com](mailto:contact@builtbyd3v.com)
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/builtbyd3v/BuiltByD3V/output/github-snake-dark.svg" width="100%" />
-</picture>
