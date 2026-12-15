@@ -37,6 +37,14 @@ A profile site where CS students find hackathon teammates, with every stat count
 
 <br />
 
+**[LOCK-IN](https://github.com/builtbyd3v/lock-in)** · Solo · iPhone app (Dec 2026)
+- Built an iPhone app blocker in SwiftUI that puts one short push in front of TikTok and Instagram, then offers 15 minutes if you still want in; Sleep Focus removes the unlock until you turn it off
+- Split the work across **4 app extensions** on Apple's Screen Time API so the gate, the timer, and the night lock keep working after a force-quit; one unit-tested function decides every state, with no server, account, or third-party packages
+
+![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=F05138) ![SwiftUI](https://img.shields.io/badge/SwiftUI-161b22?style=flat-square&logo=swift&logoColor=007AFF) ![Screen Time API](https://img.shields.io/badge/Screen%20Time%20API-161b22?style=flat-square&logo=apple&logoColor=white) ![App Intents](https://img.shields.io/badge/App%20Intents-161b22?style=flat-square&logo=apple&logoColor=white)
+
+<br />
+
 ## Open source
 
 **5 merged PRs** to **[nodeterm](https://github.com/eneskirca/nodeterm)**, a node-based terminal manager for AI coding agents:
